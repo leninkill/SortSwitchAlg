@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="SortSwitchAlg.vcxproj" />
+  <Project Path="SortSwitchAlg.vcxproj" Id="4cfb4afd-0591-401b-aa74-63334bbea1b2" />
 </Solution>
